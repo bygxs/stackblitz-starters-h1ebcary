@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 
 const navItems = [
   { href: '/', label: 'Home' },
@@ -62,11 +63,14 @@ export default function Nav() {
        
 
           <Link href="/">
-            <img
-              src="/blumbini-high-resolution-logo (1).png"
-              alt="Blumbini Logo"
-              className="h-32 mt-12"
-            />
+          <Image
+    src="/blumbini-high-resolution-logo (1).png"
+    alt="Blumbini Logo"
+    width={128}  // same as h-32
+    height={128}
+    className="mt-12"
+    priority // optional, ensures it loads fast as hero/logo
+  />
           </Link>
 
           {/* Desktop Links */}

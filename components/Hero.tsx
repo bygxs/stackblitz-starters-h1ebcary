@@ -1,6 +1,7 @@
 interface HeroProps {
   title: string;
   subtitle?: string;
+  boundaryLine?: string; // optional
 }
 
 export default function Hero({ title, subtitle }: HeroProps) {
